@@ -17,6 +17,7 @@ from osl_dynamics.data import Data
 from osl_dynamics.models.dynemo import Config
 from osl_dynamics.models.dynemo import Model
 from osl_dynamics.models import load
+from osl_dynamics.utils import set_random_seed
 import yaml
 import multiprocessing as mp
 import pickle
@@ -89,6 +90,10 @@ for run in runs:
     
     run_lab = f'run{str(run)}'
     print(f'Beginning training run {run}...')
+
+    # Set random seed
+    seed_val = run * 100 # the seed value is arbitrary, but this differentiates it from run #
+    set_random_seed(seed_val)
     
     # Ensure a clean temporary storage directory
     if os.path.exists(store_dir):
@@ -155,6 +160,9 @@ for run in runs:
         # Save free energy 
         history["free_energy"] = free_energy
         pickle.dump(history, open(os.path.join(this_model_dir, "history.pkl"), "wb"))
+
+        # Document random seed
+        history["seed_value"] = seed_val
     
     # Get alpha (time-varying mode mixtures)
     alpha = model.get_alpha(data)

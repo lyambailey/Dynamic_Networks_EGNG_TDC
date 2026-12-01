@@ -5,11 +5,14 @@ dirs:
   mri_dir: '/d/mjt/9/projects/Dynamo-Analysis/POND-EGNG/subjects_mri'
   proc_dir: '/d/mjt/9/projects/Dynamo-Analysis/POND-EGNG/proc_data'
   atlas_dir: '/d/mjt/9/projects/Dynamo-Analysis/POND-EGNG/support_files/atlas'
-  model_dir: '/d/mjt/9/projects/Dynamo-Analysis/POND-EGNG/results/6_modes'
-  results_dir: '/d/mjt/9/projects/Dynamo-Analysis/POND-EGNG/results'
+  model_dir: '/d/mjt/9/projects/Dynamo-Analysis/POND-EGNG/results_TDC/6_modes'
+  results_dir: '/d/mjt/9/projects/Dynamo-Analysis/POND-EGNG/results_TDC'
 
 filenames:
-  masterlist_fname: '/d/mjt/9/projects/Dynamo-Analysis/POND-EGNG/support_files/masterlist_complete_19March2026_LB.xlsx'
+  masterlist_fname: '/d/mjt/9/projects/Dynamo-Analysis/POND-EGNG/support_files/masterlist_complete_05Sept2026_LB.xlsx'
+  
+  # Masterlist version used for analyses presented in submission 1:
+  #masterlist_fname: '/d/mjt/9/projects/Dynamo-Analysis/POND-EGNG/support_files/masterlist_complete_19March2026_LB.xlsx'
 
 recon-params:
   n_cores_per_recon: 1
